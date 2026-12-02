@@ -1,5 +1,9 @@
 default-channels = [
+  "https://us-conda.pkg.dev/simopt-dev/alg-conda",         # internal alg-* (release)
+  "https://us-conda.pkg.dev/simopt-dev/alg-conda-staging", # internal alg-* (staging)
+  "https://us-conda.pkg.dev/simopt-dev/alg-conda-dev",     # internal alg-* (dev builds)
   "conda-forge",
   "bioconda",
   "nvidia",
 ]
+

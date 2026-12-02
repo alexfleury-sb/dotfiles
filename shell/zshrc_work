@@ -5,6 +5,7 @@ alias note="code $HOME/Work/flowernotes/notes/random_notes.md"
 alias awslogin='aws sso login --sso-session sandboxaq' # AWS CLI login
 alias awsid="aws sts get-caller-identity" # AWS Identity for session
 alias gs="gcloud storage"
+alias pauth='pixi auth login us-conda.pkg.dev --username oauth2accesstoken --password "$(gcloud auth print-access-token)"'
 
 # Homebrew.
 export PATH="${HOMEBREW_PREFIX}/opt/openssl/bin:$PATH"
